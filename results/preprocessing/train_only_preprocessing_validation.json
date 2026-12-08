@@ -1,0 +1,26 @@
+{
+  "task": "TAWOS-26",
+  "date": "2026-12-07",
+  "status": "smoke_test_passed",
+  "evaluation": "LeaveOneGroupOut",
+  "grouping_variable": "Project_ID",
+  "predictors": [
+    "Creation_Year",
+    "Creation_Month",
+    "Creation_Weekday",
+    "Creation_Hour"
+  ],
+  "preprocessing": "StandardScaler",
+  "test_estimator": "Ridge(alpha=1.0)",
+  "random_seed": 42,
+  "training_sample_size": 5000,
+  "test_sample_size": 1000,
+  "held_out_project": 1,
+  "checks": {
+    "training_only_fit": true,
+    "project_isolation": true,
+    "test_transform_without_refit": true,
+    "scaler_parameters_verified": true
+  },
+  "note": "This is a preprocessing smoke test, not final LOPO model evaluation. The pipeline must be cloned and fitted separately within every outer fold."
+}
