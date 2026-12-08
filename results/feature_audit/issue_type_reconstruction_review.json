@@ -1,0 +1,10 @@
+{
+  "task": "TAWOS-53",
+  "sample_size": 585,
+  "issues_with_type_history": 97,
+  "issues_without_type_history": 488,
+  "earliest_type_differs_from_snapshot": 94,
+  "feature_approved": false,
+  "decision": "CONDITIONAL - further validation required",
+  "limitation": "Earliest recorded previous type is only a candidate original value. Completeness of historical records is not established."
+}

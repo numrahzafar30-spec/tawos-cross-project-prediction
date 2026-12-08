@@ -1,0 +1,9 @@
+Feature,Decision,Evidence,Next_Action
+Creation_DayOfMonth,SAFE_CANDIDATE,Derived from Creation_Date,Extract and validate
+Cyclical calendar encodings,SAFE_CANDIDATE,Derived from existing calendar features,Consider in training-only experiments
+Creator_ID,DEFER,0 shared IDs across 39 projects,Verify identifier semantics
+Reconstructed initial Issue Type,DEFER,94/97 sampled historical types differ from snapshots; completeness unproven,Validate historical coverage
+Stored Issue Type,EXCLUDE,Post-creation type changes documented,Do not use stored snapshot
+Stored Priority,EXCLUDE,Historical changes and mapping issues,Defer historical reconstruction
+Stored Assignee_ID,EXCLUDE,Assignments change after creation,Do not use stored snapshot
+Stored Title and Description,EXCLUDE,Post-creation edits documented,Do not use stored snapshots
