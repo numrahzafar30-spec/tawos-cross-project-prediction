@@ -1,0 +1,14 @@
+{
+  "task": "TAWOS-29",
+  "total_folds": 39,
+  "total_runtime_seconds": 4.214,
+  "mean_fold_seconds": 0.101,
+  "max_fold_seconds": 0.207,
+  "feature_matrix_mb": 10.761,
+  "process_peak_rss_mb": 297.8,
+  "memory_note": "Peak RSS is the process high-water mark since the Jupyter kernel started.",
+  "platform": "macOS-13.6.7-x86_64-i386-64bit-Mach-O",
+  "python_version": "3.13.17",
+  "blas_thread_limit": 2,
+  "baseline_metrics_reproduced": true
+}
