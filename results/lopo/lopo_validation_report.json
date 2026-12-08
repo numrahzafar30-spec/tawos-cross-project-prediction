@@ -1,0 +1,18 @@
+{
+  "task": "TAWOS-25",
+  "protocol": "LeaveOneGroupOut",
+  "grouping_column": "Project_ID",
+  "tracking_column": "Issue_ID",
+  "target": "Resolution_Days",
+  "features": [
+    "Creation_Year",
+    "Creation_Month",
+    "Creation_Weekday",
+    "Creation_Hour"
+  ],
+  "total_issues": 352632,
+  "total_projects": 39,
+  "total_folds": 39,
+  "total_test_issues": 352632,
+  "all_invariants_passed": true
+}
