@@ -1,0 +1,62 @@
+{
+  "task": "TAWOS-32",
+  "evaluation": "LeaveOneGroupOut",
+  "projects": 39,
+  "eligible_issues": 352632,
+  "features": [
+    "Creation_Year",
+    "Creation_Month",
+    "Creation_Weekday",
+    "Creation_Hour"
+  ],
+  "target": "Resolution_Days; log1p fit, expm1 inverse and nonnegative clamp",
+  "models": {
+    "Random_Forest": {
+      "n_estimators": 60,
+      "max_depth": 12,
+      "min_samples_leaf": 20,
+      "max_features": 1.0,
+      "max_samples": 60000,
+      "bootstrap": true,
+      "random_state": 42,
+      "n_jobs": 2
+    },
+    "XGBoost": {
+      "n_estimators": 120,
+      "max_depth": 4,
+      "learning_rate": 0.07,
+      "min_child_weight": 20,
+      "subsample": 0.85,
+      "colsample_bytree": 1.0,
+      "objective": "reg:squarederror",
+      "tree_method": "hist",
+      "max_bin": 64,
+      "reg_lambda": 1.0,
+      "random_state": 42,
+      "n_jobs": 2,
+      "verbosity": 0
+    }
+  },
+  "training_notes": "All training rows from 38 projects are available to each fold; RF uses a 60,000-observation bootstrap sample per tree, while XGBoost trains on the full training population with subsample=0.85 each round. Parameters fixed before inspecting held-out results; no tuning.",
+  "checks": {
+    "one_test_project_per_fold": true,
+    "training_and_test_project_sets_disjoint": true,
+    "each_issue_tested_exactly_once": true,
+    "baseline_test_membership_and_sizes": "PASS: all 39 held-out test project IDs and issue counts match saved median/Ridge baseline",
+    "nonnegative_finite_predictions": true
+  },
+  "seconds": 431.525,
+  "packages": {
+    "python": "3.13.17",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "xgboost": "3.4.1",
+    "platform": "macOS-13.6.7-x86_64-i386-64bit-Mach-O"
+  },
+  "caveats": [
+    "No within-training nested tuning was performed; configurations are fixed.",
+    "Cross-project LOPO does not impose global chronological train/test ordering.",
+    "Target availability is restricted to eligible issues with valid resolution dates.",
+    "RF uses per-tree bootstrap subsampling; model complexity is deliberately bounded."
+  ]
+}
