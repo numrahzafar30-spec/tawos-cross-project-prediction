@@ -1,4 +1,4 @@
-"""TAWOS-32: fixed-configuration Random Forest and XGBoost under 39-project LOPO.
+""" Fixed-configuration Random Forest and XGBoost under 39-project LOPO.
 
 Save in MSc_Thesis_TAWOS/notebooks/ and run from the Jupyter notebook:
     %run tawos32_nonlinear_lopo_comparison.py
