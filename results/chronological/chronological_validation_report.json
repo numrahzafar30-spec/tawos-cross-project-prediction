@@ -1,0 +1,25 @@
+{
+  "task": "TAWOS-52",
+  "status": "computed",
+  "protocol": "80-percent project-specific creation-time cutoff, tied timestamps assigned to test",
+  "training_outcomes": "Only issues created before and resolved by cutoff",
+  "training_projects": "Same project only",
+  "test_issues": "Newly created on/after cutoff, within eligible observed-resolved cohort",
+  "min_training_labels": 30,
+  "min_test_issues": 20,
+  "total_source_issues": 352632,
+  "total_projects": 39,
+  "evaluated_projects": 38,
+  "skipped_projects": 1,
+  "matched_chronological_test_issues": 70148,
+  "no_train_test_issue_overlap": true,
+  "cutoff_and_label_availability_checks": true,
+  "same_test_issues_for_lopo_and_temporal": true,
+  "important_limitations": [
+    "Observed-resolved-issue eligibility can introduce selection bias.",
+    "LOPO training data from other projects are not restricted to the same time cutoff.",
+    "LOPO vs chronological errors compare different training populations and do not isolate a causal effect.",
+    "Project-wise results exclude projects without sufficient known training labels."
+  ],
+  "runtime_seconds": 3.667
+}
