@@ -1,0 +1,38 @@
+{
+  "task": "TAWOS-54",
+  "protocol": "39-project LeaveOneGroupOut, one held-out project per fold",
+  "model": "StandardScaler + Ridge(alpha=1.0) + TransformedTargetRegressor(log1p/expm1); predictions clipped >= 0",
+  "baseline_features": [
+    "Creation_Year",
+    "Creation_Month",
+    "Creation_Weekday",
+    "Creation_Hour"
+  ],
+  "expanded_features": [
+    "Creation_Year",
+    "Creation_Month",
+    "Creation_Weekday",
+    "Creation_Hour",
+    "Creation_DayOfMonth",
+    "Month_sin",
+    "Month_cos",
+    "Weekday_sin",
+    "Weekday_cos",
+    "Hour_sin",
+    "Hour_cos"
+  ],
+  "feature_encoding": "month sin/cos 2pi*(month-1)/12; weekday sin/cos 2pi*weekday/7; hour sin/cos 2pi*hour/24",
+  "validation": {
+    "project_isolation": true,
+    "fitted_preprocessing_train_only": true,
+    "same_test_membership": true,
+    "no_fitted_feature_selection_or_tuning": true,
+    "original_baseline_check": "PASS: full per-project original Ridge results reproduce saved LOPO baseline"
+  },
+  "rows": 352632,
+  "projects": 39,
+  "projects_improved_mae": 22,
+  "projects_improved_rmse": 25,
+  "elapsed_seconds": 17.664,
+  "note": "Expanded feature set was fixed in advance; outer held-out test scores must not be used to select among alternative feature sets. Cyclical features encode the same raw calendar information differently. Project/time generalization remains limited by the eligible resolved-issue cohort."
+}
