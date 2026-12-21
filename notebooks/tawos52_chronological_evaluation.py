@@ -1,4 +1,4 @@
-"""TAWOS-52: within-project chronological evaluation vs saved LOPO baselines.
+""" Within-project chronological evaluation vs. saved LOPO baselines.
 
 Run from the user's existing Jupyter environment or Python venv.
 Works only with local MSc_Thesis_TAWOS data and previously saved LOPO predictions.
