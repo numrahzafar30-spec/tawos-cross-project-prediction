@@ -1,0 +1,33 @@
+{
+  "projects": 39,
+  "issues": 352632,
+  "lower_MAE_than_Ridge": {
+    "RF": 14,
+    "XGBoost": 16
+  },
+  "lower_RMSE_than_Ridge": {
+    "RF": 36,
+    "XGBoost": 35
+  },
+  "persistent_high_error_projects": [
+    8,
+    14,
+    15,
+    18,
+    21,
+    22,
+    44
+  ],
+  "best_MAE_project_counts": {
+    "Median": 13,
+    "Ridge": 13,
+    "XGBoost": 8,
+    "RF": 5
+  },
+  "best_RMSE_project_counts": {
+    "RF": 22,
+    "XGBoost": 9,
+    "Median": 7,
+    "Ridge": 1
+  }
+}
