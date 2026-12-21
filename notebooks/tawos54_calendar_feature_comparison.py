@@ -1,4 +1,4 @@
-"""TAWOS-54 — locked calendar-feature experiment under 39-fold LOPO.
+""" Locked calendar-feature experiment under 39-fold LOPO.
 
 Run in the user's Jupyter notebook after saving this file under notebooks/:
     %run tawos54_calendar_feature_comparison.py
