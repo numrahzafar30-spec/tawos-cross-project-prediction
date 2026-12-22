@@ -1,0 +1,3 @@
+Project_Group,Projects,Total_Issues,Eligible_Issues,Missing_Dates,Mean_XGBoost_MAE,Missing_Rate_Pct
+Other 32 projects,32,298777,250251.0,48526.0,186.61158012544095,16.241544697215648
+Seven high-error projects,7,159455,102381.0,57074.0,685.9091470194996,35.79317048697125

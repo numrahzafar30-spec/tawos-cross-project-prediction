@@ -1,0 +1,11 @@
+Variable,Model,Spearman_Correlation
+total_issues,Ridge,0.507085020242915
+total_issues,XGBoost,0.507085020242915
+Missing_Rate_Pct,Ridge,0.1368421052631579
+Missing_Rate_Pct,XGBoost,0.1368421052631579
+Median_Days,Ridge,0.7927125506072875
+Median_Days,XGBoost,0.7927125506072875
+P95_Days,Ridge,0.953846153846154
+P95_Days,XGBoost,0.953846153846154
+Over_730_Days_Pct,Ridge,0.9690283400809717
+Over_730_Days_Pct,XGBoost,0.9690283400809717
